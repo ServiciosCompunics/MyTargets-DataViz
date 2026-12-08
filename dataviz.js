@@ -227,7 +227,7 @@
       tbody.rows[i].insertCell(0).innerText = i+1;
       for( let j=1; j< rundenCols.length; j++){
 	if( j===1 ){
-		tbody.rows[i].insertCell(j).innerHTML = '<button onmouseover="showPasseInfoLeft(['+RDdata[i].rid+'],['+(i+1)+'])">'+Runden[rundenCols[j]]+'</button>';
+		tbody.rows[i].insertCell(j).innerHTML = '<button onmouseover="showPasseInfoLeft(['+RDdata[i].rid+'],['+(i+1)+'],['+RDdata[i].points+'],['+RDdata[i].max+'],['+RDdata[i].percent+'])">'+Runden[rundenCols[j]]+'</button>';
 	} else {
 		tbody.rows[i].insertCell(j).innerText = Runden[rundenCols[j]];
 	}
